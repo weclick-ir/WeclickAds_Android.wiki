@@ -26,9 +26,12 @@ WeclickAdRequest request=new WeclickAdRequest.Builder()
 * [تبلیغ بنری(Banner)](#banner-ad-view)
 * [تبلیغ تعاملی(HTML)](#html-ad-view)
 
-
+<div dir="ltr">
 ### Banner Ad View
+</div>
 
-
+<div dir="ltr">
 ### HTML Ad View
+</div>
+
 </div>
