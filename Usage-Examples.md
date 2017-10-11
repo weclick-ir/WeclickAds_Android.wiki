@@ -6,13 +6,18 @@
 
 <p> فرآیند کلی ایجاد و نمایش تبلیغ برای همه ی انواع مختلف تبلیغ تقریبا مشابه است. برای ایحاد تبلیغ ابتدا نیاز داریم یک درخواست تبلیغ با استفاده از کلاس
 </p>
+
 <code>
 WeclickAdRequest
 </code>
+
+<p>
 ایجاد کنیم.
+</p>
 
 
 <div dir ="ltr">
+
 ```java
 
 WeclickAdRequest request=new WeclickAdRequest.Builder()
@@ -21,5 +26,6 @@ WeclickAdRequest request=new WeclickAdRequest.Builder()
 .build();
 
 ```
+
 </div>
 </div>
