@@ -20,8 +20,11 @@ WeclickAdRequest request=new WeclickAdRequest.Builder()
 ```
 پس از ایجاد درخواست با پارامتر های متناسب نیاز به ست کردن درخواست بر روی ویوی تبلیغ است:
 
-* تبلیغ بنری(Banner)
+* [تبلیغ بنری(Banner)](#banner-ad-view)
 * تبلیغ تعاملی(HTML)
+
+
+### Banner Ad View
 
 </div>
 </div>
