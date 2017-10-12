@@ -42,6 +42,48 @@ WeclickAdRequest request=new WeclickAdRequest.Builder()
 ### HTML Ad View
 
 ***
+ابتدا ویو تبلیغ رادر 
+<code>
+layout
+</code>
+اضافه کنید:
+
+<div dir ="ltr">
+
+```xml
+
+<ir.weclick.weclickads.WeclickAdView
+        android:id="@+id/weclick_ad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:elevation="20dp"
+        app:adSize="BANNER"
+        app:detachable="true">
+</ir.weclick.weclickads.WeclickAdView>
+
+```
+
+</div>
+
+سپس در بخش کد ویو تبلیغ را پیدا کرده و درخواست را روی آن ست کنید:
+
+<div dir="ltr">
+
+```java
+private WeclickAdView adView;
+
+adView= (WeclickAdView) findViewById(R.id.weclick_ad);
+
+WeclickAdRequest request=new WeclickAdRequest.Builder()
+                .setAdFormat(WeclickAdFormat.BANNER)
+                .setAdSize(WeclickAdSize.FULL_BANNER)
+                .setAge(19)
+                .setGender(1).build();
+
+```
+</div>
 
 
 </div>
