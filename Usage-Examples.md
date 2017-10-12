@@ -160,10 +160,19 @@ weclickAdRequest request=new WeclickAdRequest.Builder()
 
 ```
 
+<div dir="rtl">
+* نمایش دیالوگ
+</div>
 ```java
 WeclickOfferwall.getInstance(getContext()).vertical().showDialog(getContext(),request);
 ```
 
+<div dir="rtl">
+* نمایش اکتیویتی
+</div>
+```java
+WeclickOfferwall.getInstance(TestActivity.this).vertical().startActivity(request);
+```
 </div>
 
 </div>
