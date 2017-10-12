@@ -82,11 +82,11 @@ WeclickAdRequest request=new WeclickAdRequest.Builder()
 </div>
 
 
-* <code> setAdFormat(WeclickAdFormat adFormat) </code>
+* <div dir="ltr"><code> setAdFormat(WeclickAdFormat adFormat) </code></div>
   * مشخص کننده نوع تبلیغ درخواستی
   * **اجباری**
 
-* <code> setAdSize(WeclickAdSize adSize) </code>
+* <div dir="ltr"><code> setAdSize(WeclickAdSize adSize) </code></div>
   * مشخص کننده سایز تبلیغ درخواستی
   * **اجباری**
   * مقدار های مجاز برای تبلیغ بنری(و تعاملی):
