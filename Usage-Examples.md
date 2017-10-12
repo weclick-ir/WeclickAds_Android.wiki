@@ -55,7 +55,7 @@ layout
         android:layout_alignParentBottom="true"
         android:layout_centerHorizontal="true"
         android:elevation="20dp"
-        app:adSize="BANNER"
+        app:adSize="FULL_BANNER"
         app:detachable="true">
 </ir.weclick.weclickads.WeclickAdView>
 
