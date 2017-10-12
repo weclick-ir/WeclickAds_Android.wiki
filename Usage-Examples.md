@@ -98,6 +98,10 @@ WeclickAdRequest request=new WeclickAdRequest.Builder()
     * <code>FULL_BANNER</code>
     * <code>LEADERBOARD</code>
 
+* <div dir="ltr"> <code> setAge(int age) </code> </div>
+  * مناسب هدفمند سازی تبلیغ نمایشی برای کاربر نهایی
+  * **اختیاری**
+
 <div dir="ltr">
 
 ### HTML Ad View
