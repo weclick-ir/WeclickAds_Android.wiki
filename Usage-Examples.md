@@ -103,12 +103,16 @@ WeclickAdRequest request=new WeclickAdRequest.Builder()
   * مناسب هدفمند سازی تبلیغ نمایشی برای کاربر نهایی
   * **اختیاری**
 
-* <div dir="ltr"> <code> .setGender(int g) </code> </div>
+* <div dir="ltr"> <code> setGender(int g) </code> </div>
 
   * مناسب هدفمند سازی تبلیغ نمایشی برای کاربر نهایی
   * مقدار `1` برای مرد و مقدار `0` برای زن
   * **اختیاری**
 
+
+* <div dir="ltr"> <code> build() </code> </div>
+  
+  * اعمال پارامتر های انتخاب شده و ایجاد درخواست
 
 <div dir="ltr">
 
