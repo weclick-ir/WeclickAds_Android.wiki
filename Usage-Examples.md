@@ -177,7 +177,7 @@ WeclickOfferwall.getInstance(getContext()).vertical().showDialog(getContext(),re
 </div>
 
 ```java
-WeclickOfferwall.getInstance(TestActivity.this).vertical().startActivity(request);
+WeclickOfferwall.getInstance(getContext()).vertical().startActivity(request);
 ```
 
 </div>
