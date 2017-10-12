@@ -99,8 +99,16 @@ WeclickAdRequest request=new WeclickAdRequest.Builder()
     * <code>LEADERBOARD</code>
 
 * <div dir="ltr"> <code> setAge(int age) </code> </div>
+
   * مناسب هدفمند سازی تبلیغ نمایشی برای کاربر نهایی
   * **اختیاری**
+
+* <div dir="ltr"> <code> .setGender(int g) </code> </div>
+
+  * مناسب هدفمند سازی تبلیغ نمایشی برای کاربر نهایی
+  * مقدار `1` برای مرد و مقدار `0` برای زن
+  * **اختیاری**
+
 
 <div dir="ltr">
 
