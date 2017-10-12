@@ -144,8 +144,25 @@ adView.setRequest(request);
 
 ***
 
+</div>
 
 
+<div dir="ltr">
+
+```java
+
+weclickAdRequest request=new WeclickAdRequest.Builder()
+                .setAdFormat(WeclickAdFormat.OFFERWALL)
+                .setAdSize(WeclickAdSize.OFFERWALL)
+                .setCount(5)
+                .setAge(19)
+                .setGender(0).build();
+
+```
+
+```java
+WeclickOfferwall.getInstance(getContext()).vertical().showDialog(getContext(),request);
+```
 
 </div>
 
