@@ -114,6 +114,14 @@ WeclickAdRequest request=new WeclickAdRequest.Builder()
   
   * اعمال پارامتر های انتخاب شده و ایجاد درخواست
 
+پس از ایجاد درخواست با فراخوانی متد `setRequest` تبلیلغ از سرور دریافت و نمایش داده می‌شود.
+
+<div dir="ltr">
+<code>
+adView.setRequest(request);
+</code>
+</div>
+
 <div dir="ltr">
 
 ### HTML Ad View
