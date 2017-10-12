@@ -37,11 +37,7 @@ WeclickAdRequest request=new WeclickAdRequest.Builder()
 
 </div>
 
-<div dir="ltr">
 
-### HTML Ad View
-
-***
 ابتدا ویو تبلیغ رادر 
 <code>
 layout
@@ -84,6 +80,13 @@ WeclickAdRequest request=new WeclickAdRequest.Builder()
 
 ```
 </div>
+
+
+<div dir="ltr">
+
+### HTML Ad View
+
+***
 
 
 </div>
