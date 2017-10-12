@@ -25,6 +25,7 @@ WeclickAdRequest request=new WeclickAdRequest.Builder()
 
 * [تبلیغ بنری(Banner)](#banner-ad-view)
 * [تبلیغ تعاملی(HTML)](#html-ad-view)
+* [تبلیغ دیوار پیشنهادات(Offerwall)](#offerwall-ad)
 
 
 
@@ -135,5 +136,17 @@ adView.setRequest(request);
  فرایند ایجاد تبلیغ از نوع تعاملی کاملا مشابه ایجاد تبلیغ بنری است.تنها مورد انتخاب فرمت تبلیغ `WeclickAdFormat.HTML` است
 
 * [تبلیغ بنری(Banner)](#banner-ad-view)
+
+
+<div dir="ltr">
+
+### Offerwall Ad
+
+***
+
+
+
+
+</div>
 
 </div>
