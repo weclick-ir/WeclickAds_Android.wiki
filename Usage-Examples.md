@@ -83,18 +83,18 @@ WeclickAdRequest request=new WeclickAdRequest.Builder()
 
 
 * <code> setAdFormat(WeclickAdFormat adFormat) </code>
- * مشخص کننده نوع تبلیغ درخواستی
- * اجباری
+  * مشخص کننده نوع تبلیغ درخواستی
+  * **اجباری**
 
 * <code> setAdSize(WeclickAdSize adSize) </code>
   * مشخص کننده سایز تبلیغ درخواستی
-  * اجباری
+  * **اجباری**
   * مقدار های مجاز برای تبلیغ بنری(و تعاملی):
     * <code>BANNER</code>
     * <code>LARGE_BANNER</code>
     * <code>MEDIUM_RECTANGLE</code>
-    * <code><FULL_BANNER</code>
-    * <code><LEADERBOARD</code>
+    * <code>FULL_BANNER</code>
+    * <code>LEADERBOARD</code>
 
 <div dir="ltr">
 
