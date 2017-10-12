@@ -128,6 +128,9 @@ adView.setRequest(request);
 
 ***
 
+ فرایند ایجاد تبلیغ از نوع تعاملی کاملا مشابه ایجاد تبلیغ بنری است.تنها مورد انتخاب فرمت تبلیغ WeclickAdFormat.HTML است
+
+* [تبلیغ تعاملی(HTML)](#html-ad-view)
 
 </div>
 
