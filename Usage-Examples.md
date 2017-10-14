@@ -190,7 +190,9 @@ WeclickOfferwall.getInstance(getContext()).vertical().startActivity(request);
 </div>
 
 ```java
-WeclickOfferwall.getInstance(getContext()).vertical().startActivity(request);
+View wOfferwallView = WeclickOfferwall.getInstance(this).vertical().getView(request);
+//parent view       
+wOfferwallContainer.addView(wOfferwallView);
 ```
 
 </div>
