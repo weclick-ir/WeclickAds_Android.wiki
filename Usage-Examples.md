@@ -182,4 +182,16 @@ WeclickOfferwall.getInstance(getContext()).vertical().startActivity(request);
 
 </div>
 
+
+* نمایش ویو
+
+
+
+</div>
+
+```java
+WeclickOfferwall.getInstance(getContext()).vertical().startActivity(request);
+```
+
+</div>
 </div>
