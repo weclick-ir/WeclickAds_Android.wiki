@@ -173,7 +173,9 @@ weclickAdRequest request=new WeclickAdRequest.Builder()
 </div>
 
 ```java
-WeclickOfferwall.getInstance(getContext()).vertical().showDialog(getContext(),request);
+WeclickOfferwall.getInstance(getContext())
+        .vertical()
+        .showDialog(getContext(),request);
 ```
 
 <div dir="rtl">
@@ -183,7 +185,9 @@ WeclickOfferwall.getInstance(getContext()).vertical().showDialog(getContext(),re
 </div>
 
 ```java
-WeclickOfferwall.getInstance(getContext()).vertical().startActivity(request);
+WeclickOfferwall.getInstance(getContext())
+        .vertical()
+        .startActivity(request);
 ```
 
 </div>
@@ -196,7 +200,9 @@ WeclickOfferwall.getInstance(getContext()).vertical().startActivity(request);
 </div>
 
 ```java
-View wOfferwallView = WeclickOfferwall.getInstance(this).vertical().getView(request);
+View wOfferwallView = WeclickOfferwall.getInstance(this)
+        .vertical()
+        .getView(request);
 //parent view       
 wOfferwallContainer.addView(wOfferwallView);
 ```
