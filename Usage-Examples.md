@@ -149,6 +149,9 @@ adView.setRequest(request);
 
 <div dir="ltr">
 
+
+برای نمایش دیوار پیشنهادات پس از ایجاد درخواست متناسب با استفاده از کلاس `Offerwall` برای ایجاد ویو مورد نظر اقدام کنید
+
 ```java
 
 weclickAdRequest request=new WeclickAdRequest.Builder()
@@ -162,7 +165,11 @@ weclickAdRequest request=new WeclickAdRequest.Builder()
 
 <div dir="rtl">
 
+دیوار پیشنهادات امکان ایجاد ۳ ویو مختلف را برای شما فراهم کرده:
+
 * نمایش دیالوگ
+
+
 
 </div>
 
