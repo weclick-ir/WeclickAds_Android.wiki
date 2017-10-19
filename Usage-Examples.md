@@ -208,4 +208,39 @@ wOfferwallContainer.addView(wOfferwallView);
 ```
 
 </div>
+
+
+<div dir="ltr">
+
+### Native Ad
+
+***
+</div>
+
+
+<div dir="ltr">
+
+```java
+
+ WeclickAdRequest weclickAdRequest=new WeclickAdRequest.Builder()
+                .setAdFormat(WeclickAdFormat.NATIVE)
+                .setAdSize(WeclickAdSize.NATIVE)
+                .setCount(count)
+                .build();
+
+        WeclickNative.getInstance(this).getNativeAd(weclickAdRequest, new OnNativeAdLoadListener() {
+            @Override
+            public void loadComplete(ArrayList<WNativeAd> arrayList) {
+                Toast.makeText(NativeActivity.this,"Native add loaded size = "+arrayList.size(),Toast.LENGTH_SHORT).show();
+                adapter=new SimpleRVAdapter(arrayList);
+                rvNative.setLayoutManager(new LinearLayoutManager(NativeActivity.this,LinearLayoutManager.VERTICAL,false));
+                rvNative.setAdapter(adapter);
+            }
+        });
+
+```
+
+
+</div>
+
 </div>
