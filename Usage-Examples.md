@@ -26,7 +26,7 @@ WeclickAdRequest request=new WeclickAdRequest.Builder()
 * [تبلیغ بنری(Banner)](#banner-ad-view)
 * [تبلیغ تعاملی(HTML)](#html-ad-view)
 * [تبلیغ دیوار پیشنهادات(Offerwall)](#offerwall-ad)
-
+* [تبلیغ همسان(Native)](#native-ad)
 
 
 
@@ -228,7 +228,7 @@ wOfferwallContainer.addView(wOfferwallView);
                 .setCount(count)
                 .build();
 
-        WeclickNative.getInstance(this).getNativeAd(weclickAdRequest, new OnNativeAdLoadListener() {
+WeclickNative.getInstance(this).getNativeAd(weclickAdRequest, new OnNativeAdLoadListener() {
             @Override
             public void loadComplete(ArrayList<WNativeAd> arrayList) {
                 Toast.makeText(NativeActivity.this,"Native add loaded size = "+arrayList.size(),Toast.LENGTH_SHORT).show();
