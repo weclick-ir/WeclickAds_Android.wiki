@@ -221,6 +221,7 @@ wOfferwallContainer.addView(wOfferwallView);
 برای ایجاد تبلیغ همسان کافیست درخواست  این نوع تبلیغ را ایجاد کرده و با استفاده از کلاس `WeclickNative` دیتای خام تبلیغ را در کالبک `OnNativeAdLoadListener` دریافت کنید!
 
 <div dir="ltr">
+
 ```java
 
  WeclickAdRequest weclickAdRequest=new WeclickAdRequest.Builder()
@@ -240,6 +241,7 @@ WeclickNative.getInstance(this).getNativeAd(weclickAdRequest, new OnNativeAdLoad
         });
 
 ```
+
 </div>
 
 کالبک OnNativeAdLoadListener شامال متد loadComplete است ک پس ازلود شدن تبلیغ فراخوانی میشود و لیستی از تبلیغ را بصورت دیتای خام در اختیار برنامه نویس قرار می‌دهد!
