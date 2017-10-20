@@ -245,7 +245,7 @@ WeclickNative.getInstance(this).getNativeAd(weclickAdRequest, new OnNativeAdLoad
 
 </div>
 
-<div dir="dir">
+<div dir="rtl">
 
 کالبک OnNativeAdLoadListener شامال متد loadComplete است ک پس ازلود شدن تبلیغ فراخوانی میشود و لیستی از تبلیغ را بصورت دیتای خام در اختیار برنامه نویس قرار می‌دهد!
 
@@ -262,4 +262,5 @@ WeclickNative.getInstance(this).getNativeAd(weclickAdRequest, new OnNativeAdLoad
 * `getCallback()` : `OnClickListener` هر تبلیغ ک تعیین می‌کند پس از کلیک بر روی تبلیغ چ اتفاقی رخ دهد!
 
 </div>
+
 </div>
