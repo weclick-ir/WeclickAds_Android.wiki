@@ -220,6 +220,9 @@ wOfferwallContainer.addView(wOfferwallView);
 
 <div dir="ltr">
 
+
+برای ایجاد تبلیغ همسان کافیست درخواست  این نوع تبلیغ را ایجاد کرده و با استفاده از کلاس `WeclickNative` دیتای خام تبلیغ را در کالبک `OnNativeAdLoadListener` دریافت کنید!
+
 ```java
 
  WeclickAdRequest weclickAdRequest=new WeclickAdRequest.Builder()
@@ -240,7 +243,20 @@ WeclickNative.getInstance(this).getNativeAd(weclickAdRequest, new OnNativeAdLoad
 
 ```
 
-
 </div>
+
+کالبک OnNativeAdLoadListener شامال متد loadComplete است ک پس ازلود شدن تبلیغ فراخوانی میشود و لیستی از تبلیغ را بصورت دیتای خام در اختیار برنامه نویس قرار می‌دهد!
+
+اطلاعاتی ک برای هر تبلیغ `WNativeAd` در اختیار برنامه نویس قرار می‌گیرد:
+
+* `getTitle()` : تیتر تبلیغ
+* `getText()` :  متن توضیحات تبلیغ
+* `getActionButtonText()` : متن دکمه  تبلیغ
+* `getFileSize()` : حجم فایل دانلودی
+  *‌در صورتی ک تبلیغ فایل قابل دانلود باشد 
+* `getIconUrl()`: عکس کوچک تبلیغ
+* `getLargImageUrl()` : عکس بزگ تبلیغ
+  * این پارامتر ممکن است مقدار `null` برگرداند
+* `getCallback()` : `OnClickListener` هر تبلیغ ک تعیین می‌کند پس از کلیک بر روی تبلیغ چ اتفاقی رخ دهد!
 
 </div>
